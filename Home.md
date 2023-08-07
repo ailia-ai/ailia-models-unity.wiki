@@ -1,5 +1,7 @@
 # History
 
+- 2023/08/03 Added silero-vad
+- 2023/07/14 Added real-esrgan
 - 2023/05/23 Added midas
 - 2023/04/15 Added detic
 - 2023/01/05 Added blazehand
