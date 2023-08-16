@@ -1,5 +1,6 @@
 # History
 
+- 2023/08/16 Added rvc-f0
 - 2023/08/08 Added rvc, diffusion-inpainting, diffusion-super-resolution, stable-diffusion
 - 2023/08/03 Added silero-vad
 - 2023/07/14 Added real-esrgan
