@@ -1,5 +1,6 @@
 # History
 
+- 2023/09/22 Added facemesh_v2
 - 2023/09/21 Added lipgan
 - 2023/08/16 Added rvc-f0
 - 2023/08/08 Added rvc, diffusion-inpainting, diffusion-super-resolution, stable-diffusion
