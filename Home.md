@@ -1,5 +1,6 @@
 # History
 
+- 2024/01/17 Added paddleocr
 - 2023/10/19 Added sentence-transformer-japanese, multilingual-e5
 - 2023/09/22 Added facemesh_v2
 - 2023/09/21 Added lipgan
