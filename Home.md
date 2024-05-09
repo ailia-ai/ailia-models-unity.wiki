@@ -1,5 +1,6 @@
 # History
 
+- 2024/05/09 Added whisper, fugumt (Import ailia SDK from Unity Package Manager)
 - 2024/01/17 Added paddleocr
 - 2023/10/19 Added sentence-transformer-japanese, multilingual-e5
 - 2023/09/22 Added facemesh_v2
