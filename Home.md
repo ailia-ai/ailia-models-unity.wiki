@@ -1,5 +1,6 @@
 # History
 
+- 2025/04/19 Added e2pose
 - 2024/06/18 Added tacotron2, gpt-sovits
 - 2024/06/10 Added pose_resnet
 - 2024/05/09 Added whisper, fugumt (Import ailia SDK from Unity Package Manager)
