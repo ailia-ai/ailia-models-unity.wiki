@@ -1,5 +1,6 @@
 # History
 
+- 2025/04/24 Added Segment Anything
 - 2025/04/19 Added e2pose
 - 2024/09/30 Added gemma2, llama3.2
 - 2024/06/18 Added tacotron2, gpt-sovits
