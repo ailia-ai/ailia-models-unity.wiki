@@ -1,5 +1,6 @@
 # History
 
+- 2025/12/25 Added sensevoice
 - 2025/07/07 Added byte-track
 - 2025/05/28 Added yolov11-seg
 - 2025/04/24 Added Segment Anything
