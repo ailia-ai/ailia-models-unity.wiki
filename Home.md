@@ -1,5 +1,6 @@
 # History
 
+- 2026/02/02 Added embeddinggemma, paddleocr-v3 (Require ailia Tokenizer 1.6)
 - 2025/12/25 Added sensevoice
 - 2025/12/24 Added silerovad v6.2
 - 2025/07/07 Added byte-track
