@@ -1,6 +1,6 @@
 # History
 
-- 2026/03/11 Added gemma3n (ailia LLM 1.4)
+- 2026/03/11 Added gemma3n (ailia LLM 1.4), gpt-sovits-v2 (ailia Voice 1.5)
 - 2026/02/02 Added embeddinggemma, paddleocr-v3 (Require ailia Tokenizer 1.6)
 - 2025/12/25 Added sensevoice
 - 2025/12/24 Added silerovad v6.2
